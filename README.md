@@ -109,18 +109,23 @@ supply-chain-performance-analysis/
 ├── Supply_Chain_Complete_Analysis.ipynb     # End-to-end cleaning, EDA, visualizations & RF model
 ├── Supply_Chain_Performance_ReportAA.pdf    # Executive report with charts, KPIs & recommendations
 └── README.md                                # Project documentation
+```
+
+---
 
 ## 🚀 How to Run Locally
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/vishaltilokani/supply-chain-performance-analysis.git](https://github.com/vishaltilokani/supply-chain-performance-analysis.git)
+   git clone https://github.com/vishaltilokani/supply-chain-performance-analysis.git
    cd supply-chain-performance-analysis
    ```
+
 2. **Install dependencies:**
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn jupyter
    ```
+
 3. **Run the analysis:**
    - Ensure `DataCoSupplyChainDataset.csv` is in the root directory (loaded with `encoding="latin-1"`).
    - Open `Supply_Chain_Complete_Analysis.ipynb` in Jupyter Notebook or Google Colab and run all cells.
