@@ -78,7 +78,7 @@ To proactively flag high-risk orders prior to dispatch, a supervised classificat
 | **Class 1 (Late Delivery)** | **0.78** | **0.75** | **0.77** | 19,795 |
 | **Overall / Weighted Avg** | **0.74** | **0.74** | **0.74** | **34,553** |
 
-> **Model Takeaway:** When the model flags an order as a late-delivery risk, it is right **78% of the time** while capturing **75% of all actual late deliveries** enabling targeted logistics intervention before dispatch.
+> **Model Takeaway:** When the model flags an order as a late-delivery risk, it is right **78% of the time** while capturing **75% of all actual late deliveries**—enabling targeted logistics intervention before dispatch.
 
 ---
 
@@ -105,11 +105,13 @@ To proactively flag high-risk orders prior to dispatch, a supervised classificat
 
 ```text
 supply-chain-performance-analysis/
-├── DataCoSupplyChainDataset.csv             # Raw dataset (180,519 orders, 53 features)
+├── DescriptionDataCoSupplyChain.csv         # Data dictionary & field descriptions (53 variables)
 ├── Supply_Chain_Complete_Analysis.ipynb     # End-to-end cleaning, EDA, visualizations & RF model
 ├── Supply_Chain_Performance_ReportAA.pdf    # Executive report with charts, KPIs & recommendations
 └── README.md                                # Project documentation
 ```
+
+*(Note: Due to GitHub's file size limits, the 91.5 MB raw dataset `DataCoSupplyChainDataset.csv` is hosted in [GitHub Releases](https://github.com/vishaltilokani/supply-chain-performance-analysis/releases).)*
 
 ---
 
@@ -117,18 +119,20 @@ supply-chain-performance-analysis/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/vishaltilokani/supply-chain-performance-analysis.git
+   git clone [https://github.com/vishaltilokani/supply-chain-performance-analysis.git](https://github.com/vishaltilokani/supply-chain-performance-analysis.git)
    cd supply-chain-performance-analysis
    ```
 
-2. **Install dependencies:**
+2. **Download the Dataset:**
+   - Download `DataCoSupplyChainDataset.csv` (`180,519` rows × `53` columns) from the [GitHub Releases (`v1.0`)](https://github.com/vishaltilokani/supply-chain-performance-analysis/releases/tag/v1.0) page and place it in the project root directory.
+
+3. **Install dependencies:**
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn jupyter
    ```
 
-3. **Run the analysis:**
-   - Ensure `DataCoSupplyChainDataset.csv` is in the root directory (loaded with `encoding="latin-1"`).
-   - Open `Supply_Chain_Complete_Analysis.ipynb` in Jupyter Notebook or Google Colab and run all cells.
+4. **Run the analysis:**
+   - Open `Supply_Chain_Complete_Analysis.ipynb` in Jupyter Notebook or Google Colab and run all cells (the dataset is loaded with `encoding="latin-1"`).
 
 ---
 
