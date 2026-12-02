@@ -78,7 +78,7 @@ To proactively flag high-risk orders prior to dispatch, a supervised classificat
 | **Class 1 (Late Delivery)** | **0.78** | **0.75** | **0.77** | 19,795 |
 | **Overall / Weighted Avg** | **0.74** | **0.74** | **0.74** | **34,553** |
 
-> **Model Takeaway:** When the model flags an order as a late-delivery risk, it is right **78% of the time** while capturing **75% of all actual late deliveries**—enabling targeted logistics intervention before dispatch.
+> **Model Takeaway:** When the model flags an order as a late-delivery risk, it is right **78% of the time** while capturing **75% of all actual late deliveries** enabling targeted logistics intervention before dispatch.
 
 ---
 
